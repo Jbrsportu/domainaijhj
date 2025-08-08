@@ -1,0 +1,6 @@
+{
+  "name": "Domain Genie AI",
+  "description": "An AI-powered assistant to discover new domain names from keywords. You can also upload and search your own list of domains.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
